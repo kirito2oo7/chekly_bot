@@ -1,3 +1,5 @@
 bot.log
 .env
 venv
+test.py
+database.py
