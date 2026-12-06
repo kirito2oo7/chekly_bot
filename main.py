@@ -73,7 +73,7 @@ async def handle_messages(update: Update, context: ContextTypes.DEFAULT_TYPE):
     text = update.message.text
 
     # Start collecting
-    if text == "Xaridlar ro'yxati" or text == "/xaridlar_royxati":
+    if text == "Xaridlar ro'yxati🧾" or text == "/xaridlar_royxati":
 
         context.user_data["collecting"] = True
         context.user_data["items"] = []
